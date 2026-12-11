@@ -8,9 +8,9 @@ window.AUROVA_CONFIG = {
   links: {
     // Tombol "Unduh APK". Ganti dengan link MediaFire kamu, contoh:
     // download: "https://www.mediafire.com/file/xxxxxxxx/Aurova.apk/file",
-    download: "https://github.com/vinxzoffcc/Aurova-Music/releases/latest",
+    download: "https://www.mediafire.com/file/5glll8gh55wstnm/Aurova.apk/file",
 
     // Link kecil "Semua rilis di ..." di bawah tombol
-    releases: "https://github.com/vinxzoffcc/Aurova-Music/releases"
+    releases: ""
   }
 };
