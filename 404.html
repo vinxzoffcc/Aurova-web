@@ -1,23 +1,77 @@
 <!doctype html>
-<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07070a">
 <title>Aurova</title>
+<link rel="icon" href="/assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
 <style>
-body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b0b0f;color:#fff;font-family:system-ui,sans-serif;text-align:center}
-.card{max-width:340px;padding:32px 24px;border-radius:28px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12)}
-h1{font-size:22px;margin:0 0 6px}p{color:#aaa;margin:6px 0 20px}
-.code{font-size:30px;letter-spacing:6px;font-weight:700;margin:12px 0 22px}
-a{display:block;padding:15px;border-radius:999px;text-decoration:none;font-weight:600;margin-top:10px}
-.p{background:#fff;color:#000}.s{background:rgba(255,255,255,.12);color:#fff}
-</style></head><body><div class="card">
-<h1>Gabung ruang Aurova</h1><p>Kamu diundang dengerin musik bareng.</p>
-<div class="code" id="code">-----</div>
-<a class="p" id="open" href="#">Buka di Aurova</a>
-<a class="s" href="https://github.com/vinxzoffcc/Aurova-Music/releases/latest">Belum punya? Unduh Aurova</a>
+:root{--bg:#07070a;--ink:#f4f1ea;--mut:#a7a39a;--amb:#FFB020;--ln:rgba(255,255,255,.16)}
+*{box-sizing:border-box;margin:0}
+body{min-height:100vh;min-height:100dvh;background:var(--bg);color:var(--ink);font:400 16px/1.5 "Bricolage Grotesque",system-ui,sans-serif;display:grid;place-items:center;padding:20px 16px;overflow-x:hidden}
+.mesh{position:fixed;inset:0;z-index:-1;background:
+radial-gradient(60vmax 50vmax at 85% -10%,rgba(255,176,32,.22),transparent 60%),
+radial-gradient(50vmax 45vmax at -10% 40%,rgba(120,80,255,.18),transparent 60%),
+radial-gradient(55vmax 45vmax at 90% 95%,rgba(255,80,120,.14),transparent 60%),var(--bg)}
+.card{width:100%;max-width:380px;padding:26px 22px 22px;border-radius:32px;text-align:center;background:linear-gradient(150deg,rgba(255,255,255,.13),rgba(255,255,255,.04));border:1px solid var(--ln);box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 30px 70px -25px #000;-webkit-backdrop-filter:blur(24px) saturate(1.4);backdrop-filter:blur(24px) saturate(1.4);animation:in .6s cubic-bezier(.2,1.2,.4,1) both}
+@keyframes in{from{opacity:0;transform:translateY(18px) scale(.96)}}
+.brand{display:inline-flex;align-items:center;gap:8px;font-weight:800;letter-spacing:-.02em;text-decoration:none;color:var(--ink);font-size:15px}
+.brand img{width:26px;height:26px;border-radius:8px}
+.live{display:inline-flex;align-items:center;gap:7px;margin:20px 0 6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--amb);font-weight:600}
+.live i{width:7px;height:7px;border-radius:50%;background:var(--amb);box-shadow:0 0 0 0 rgba(255,176,32,.6);animation:p 1.6s infinite}
+@keyframes p{70%{box-shadow:0 0 0 9px rgba(255,176,32,0)}100%{box-shadow:0 0 0 0 rgba(255,176,32,0)}}
+h1{font-size:28px;line-height:1.1;letter-spacing:-.03em;font-weight:800}
+h1 em{font:italic 400 32px "Instrument Serif",Georgia,serif;color:var(--amb)}
+.sub{color:var(--mut);margin:8px 0 20px;font-size:15px}
+.code{display:flex;justify-content:center;gap:7px;margin:0 0 6px}
+.code b{width:42px;height:54px;border-radius:14px;display:grid;place-items:center;font-size:24px;font-weight:800;background:rgba(255,255,255,.07);border:1px solid var(--ln);box-shadow:inset 0 1px 0 rgba(255,255,255,.18)}
+.cap{font-size:12px;color:var(--mut);margin-bottom:22px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:16px;border-radius:999px;text-decoration:none;font-weight:800;font-size:16px;transition:transform .15s}
+.btn:active{transform:scale(.96)}
+.p{background:var(--amb);color:#1a1100;box-shadow:0 12px 30px -10px rgba(255,176,32,.6)}
+.s{margin-top:10px;background:rgba(255,255,255,.09);border:1px solid var(--ln);color:var(--ink)}
+.hint{margin-top:16px;font-size:13px;color:var(--mut);min-height:20px;transition:opacity .4s}
+.steps{margin:20px 0 0;padding-top:16px;border-top:1px solid var(--ln);display:flex;gap:10px;text-align:left}
+.steps div{flex:1;font-size:12.5px;color:var(--mut);line-height:1.35}
+.steps span{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:rgba(255,176,32,.16);color:var(--amb);font-weight:800;font-size:12px;margin-bottom:6px}
+.steps b{display:block;color:var(--ink);font-weight:600;font-size:13px}
+.noroom .live,.noroom .code,.noroom .cap,.noroom .steps{display:none}
+</style></head><body><div class="mesh"></div>
+<main class="card" id="card">
+<a class="brand" href="/"><img src="/assets/icon.png" alt="">Aurova</a><br>
+<div class="live"><i></i>Ruang Dengar Bersama</div>
+<h1 id="h">Kamu diundang <em>dengerin bareng</em></h1>
+<p class="sub" id="sub">Buka Aurova, lagunya langsung sinkron sama temen kamu.</p>
+<div class="code" id="code" aria-label="Kode ruang"></div>
+<p class="cap" id="cap">Kode ruang</p>
+<a class="btn p" id="open" href="#">Buka di Aurova</a>
+<a class="btn s" id="get" href="/#pasang">Belum punya Aurova? Pasang dulu</a>
+<p class="hint" id="hint"></p>
+<div class="steps">
+<div><span>1</span><b>Pasang</b>Unduh Aurova dari web ini</div>
+<div><span>2</span><b>Buka lagi</b>Ketuk tautan undangan ini lagi</div>
+<div><span>3</span><b>Gabung</b>Musik langsung sinkron</div>
 </div>
+</main>
 <script>
-var m=location.pathname.match(/\/t\/([A-Za-z0-9]+)/);var c=m?m[1].toUpperCase():"";
-if(!c){document.querySelector("h1").textContent="Halaman tidak ditemukan";document.querySelector("p").textContent="Link yang kamu buka nggak ada.";document.getElementById("open").href="/";document.getElementById("open").textContent="Ke beranda";}
-document.getElementById("code").textContent=c||"-----";
-var u="aurova://room/"+c;document.getElementById("open").href=u;
-if(c)setTimeout(function(){location.href=u},400);
+var m=location.pathname.match(/\/t\/([A-Za-z0-9]+)/),c=m?m[1].toUpperCase():"";
+var card=document.getElementById("card"),open=document.getElementById("open"),hint=document.getElementById("hint");
+if(!c){
+ card.classList.add("noroom");
+ document.getElementById("h").innerHTML="Halaman <em>nggak ketemu</em>";
+ document.getElementById("sub").textContent="Link yang kamu buka nggak ada atau sudah salah ketik.";
+ open.textContent="Ke beranda Aurova";open.href="/";
+ document.getElementById("get").style.display="none";
+}else{
+ var box=document.getElementById("code");
+ c.split("").forEach(function(ch){var b=document.createElement("b");b.textContent=ch;box.appendChild(b)});
+ var u="aurova://room/"+c;open.href=u;
+ var android=/android/i.test(navigator.userAgent);
+ if(!android){hint.textContent="Aurova cuma ada untuk Android. Buka link ini dari HP Android kamu ya.";}
+ else{
+  hint.textContent="Mencoba membuka Aurova…";
+  setTimeout(function(){location.href=u},350);
+  setTimeout(function(){hint.textContent="Belum kebuka? Kemungkinan Aurova belum terpasang, pasang dulu lewat tombol di atas."},2200);
+ }
+}
 </script></body></html>

@@ -3,204 +3,207 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Aurova — Musik dalam Liquid Glass</title>
-<meta name="description" content="Pemutar musik Android native dengan tampilan Liquid Glass di atas YouTube Music. Lirik kata demi kata, mode offline, gratis dan open source.">
-<meta name="theme-color" content="#000000">
+<title>Aurova — Musik Android bergaya Liquid Glass</title>
+<meta name="description" content="Aurova: pemutar musik Android dengan tampilan Liquid Glass ala iOS 26, Dynamic Island di atas aplikasi lain, lirik sinkron, dan Dengar Bersama. Gratis dan open source.">
+<meta name="theme-color" content="#07070a">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Aurova — Musik dalam Liquid Glass">
-<meta property="og:description" content="Pemutar musik Android native di atas YouTube Music. Lirik kata demi kata, offline, gratis dan open source.">
+<meta property="og:title" content="Aurova — Musik Android bergaya Liquid Glass">
+<meta property="og:description" content="Dynamic Island, lirik sinkron, Dengar Bersama. Gratis dan open source.">
 <meta property="og:image" content="assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="icon" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Serif:ital@0;1&display=swap">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<div class="ambient"></div>
+<a class="skip" href="#isi">Lompat ke konten</a>
+<div class="mesh" aria-hidden="true"></div>
 
-<nav class="nav glass" id="nav">
-  <a class="brand" href="#top"><img src="assets/icon.png" alt="" width="28" height="28">Aurova</a>
-  <div class="links">
-    <a class="hide-s" href="#fitur">Fitur</a>
-    <a class="hide-s" href="#layar">Layar</a>
-    <a class="hide-s" href="#faq">FAQ</a>
-    <a class="btn sm" href="#unduh">Unduh</a>
+<!-- Dynamic Island hidup -->
+<div class="island-wrap" aria-hidden="true">
+  <div class="island" id="island" data-state="0">
+    <div class="isl-row">
+      <img class="isl-art" src="assets/icon.png" alt="" width="28" height="28">
+      <div class="isl-txt">
+        <b class="isl-title" id="islTitle">Aurova</b>
+        <span class="isl-sub" id="islSub">siap dengerin?</span>
+      </div>
+      <div class="eq"><i></i><i></i><i></i><i></i></div>
+    </div>
+    <div class="isl-lyric" id="islLyric">♪ ♪ ♪</div>
   </div>
-</nav>
+</div>
 
-<main id="top">
-  <!-- HERO -->
-  <header class="hero">
-    <div class="wrap">
-      <span class="eyebrow rv">Aurova untuk Android</span>
-      <h1 class="rv d1">Musik dalam<br>Liquid Glass.</h1>
-      <p class="sub rv d2">Pemutar musik Android native di atas YouTube Music, dengan lirik kata demi kata, mode offline, dan tampilan kaca yang halus di setiap layar.</p>
-      <div class="cta rv d3">
-        <a class="btn" href="#unduh">Unduh untuk Android</a>
-        <a class="btn ghost" href="#fitur">Lihat isinya ›</a>
-      </div>
-      <p class="fine rv d3">Gratis · Open source · Android 12 atau lebih baru</p>
+<header class="top">
+  <a class="brand" href="#" aria-label="Aurova, ke atas"><img src="assets/icon.png" alt="" width="28" height="28"><span>Aurova</span></a>
+  <nav aria-label="Navigasi">
+    <a href="#galeri">Galeri</a><a href="#fitur">Fitur</a><a href="#bareng">Bareng</a><a href="#pasang">Pasang</a><a href="#faq">FAQ</a>
+  </nav>
+</header>
 
-      <div class="stage rv d3">
-        <div class="phone side l float" style="animation-delay:-3s"><img src="assets/shots/library.jpg" alt="Halaman pustaka dengan playlist pintar" loading="lazy"></div>
-        <div class="phone main float"><img src="assets/shots/home.jpg" alt="Beranda Aurova dengan lagu yang baru diputar"></div>
-        <div class="phone side r float" style="animation-delay:-6s"><img src="assets/shots/now-playing.jpg" alt="Layar pemutar dengan sampul penuh" loading="lazy"></div>
-      </div>
+<main id="isi">
+<section class="hero">
+  <p class="kicker">Pemutar musik Android · gratis · <em>open source</em></p>
+  <h1>Musik<br>yang <em>kayak</em><br>kaca cair<span class="dot">.</span></h1>
+  <div class="hero-side">
+    <p class="lead">Aurova bawa tampilan Liquid Glass ala iOS 26 ke Android. Ada Dynamic Island yang nemplok di atas aplikasi lain, lirik yang jalan sendiri, dan ruang dengerin bareng temen.</p>
+    <div class="cta">
+      <a class="btn" data-link="download" href="https://github.com/vinxzoffcc/Aurova-Music/releases/latest">Unduh APK</a>
+      <a class="btn ghost" href="#galeri">Intip tampilannya</a>
     </div>
-  </header>
-
-  <!-- TAGLINE -->
-  <div class="tagline wrap">
-    <div class="kicker rv">Sedang diputar</div>
-    <p class="rv d1">Sampulnya memenuhi layar. Antarmukanya menyingkir.</p>
+    <p class="meta"><span data-text="version">Versi 0.3.5</span> · Android · <a data-link="releases" href="https://github.com/vinxzoffcc/Aurova-Music/releases">semua rilis</a></p>
   </div>
+</section>
 
-  <!-- LIRIK -->
-  <section id="fitur">
-    <div class="wrap split">
-      <div>
-        <div class="kicker rv">Pemutar</div>
-        <h2 class="rv d1">Lirik yang selalu<br>ikut bernyanyi.</h2>
-        <p class="lead rv d2">Sampul penuh yang lebur ke blur progresif, dengan warna aksen yang diambil dari lagu. Pemutarnya membuka mulus dari mini player.</p>
-        <ul class="ticks rv d2">
-          <li>Lirik tersinkron kata demi kata, ketuk baris untuk melompat</li>
-          <li>Terjemahan di bawah tiap baris, dalam bahasa pilihanmu</li>
-          <li>Tahan satu baris untuk membagikannya sebagai kartu lirik</li>
-          <li>Antrean yang bisa diseret, geser untuk hapus dengan Undo</li>
-          <li>Audio Premium 256 kbps, crossfade, equalizer, Sound Check</li>
-          <li>Timer tidur, kecepatan putar, dan shuffle pintar</li>
-        </ul>
-      </div>
-      <div class="shot rv d1"><div class="phone float"><img src="assets/shots/lyrics.jpg" alt="Lirik tersinkron kata demi kata" loading="lazy"></div></div>
+<section id="galeri" class="gal" aria-labelledby="galH">
+  <div class="sec-head">
+    <p class="num">01</p>
+    <h2 id="galH">Galeri <em>layar</em></h2>
+    <div class="arrows">
+      <button id="prev" aria-label="Geser ke kiri">←</button>
+      <button id="next" aria-label="Geser ke kanan">→</button>
     </div>
-  </section>
+  </div>
+  <ul class="track" id="track" tabindex="0" aria-label="Tangkapan layar Aurova, geser ke samping">
+    <li><figure><img src="assets/shots/home.jpg" alt="Layar Beranda Aurova" width="432" height="960" loading="eager"><figcaption>Beranda</figcaption></figure></li>
+    <li><figure><img src="assets/shots/now-playing.jpg" alt="Layar sedang diputar" width="432" height="960" loading="lazy"><figcaption>Lagi diputar</figcaption></figure></li>
+    <li><figure><img src="assets/shots/lyrics.jpg" alt="Lirik sinkron layar penuh" width="432" height="960" loading="lazy"><figcaption>Lirik sinkron</figcaption></figure></li>
+    <li class="wide"><figure><img src="assets/shots/landscape-player.jpg" alt="Pemutar dalam mode landscape" width="960" height="432" loading="lazy"><figcaption>Mode landscape</figcaption></figure></li>
+    <li><figure><img src="assets/shots/lyrics-widget.jpg" alt="Lirik di layar kunci dan widget" width="432" height="960" loading="lazy"><figcaption>Lirik di widget</figcaption></figure></li>
+    <li><figure><img src="assets/shots/library.jpg" alt="Layar Koleksi" width="432" height="960" loading="lazy"><figcaption>Koleksi</figcaption></figure></li>
+    <li><figure><img src="assets/shots/search-lyrics.jpg" alt="Pencarian lagu lewat lirik" width="432" height="960" loading="lazy"><figcaption>Cari lewat lirik</figcaption></figure></li>
+    <li><figure><img src="assets/shots/album.jpg" alt="Halaman album" width="432" height="960" loading="lazy"><figcaption>Album</figcaption></figure></li>
+    <li><figure><img src="assets/shots/artist.jpg" alt="Halaman artis" width="432" height="960" loading="lazy"><figcaption>Artis</figcaption></figure></li>
+    <li><figure><img src="assets/shots/queue.jpg" alt="Antrean lagu" width="432" height="960" loading="lazy"><figcaption>Antrean</figcaption></figure></li>
+    <li><figure><img src="assets/shots/playlist-suggestions.jpg" alt="Saran playlist" width="432" height="960" loading="lazy"><figcaption>Saran playlist</figcaption></figure></li>
+    <li><figure><img src="assets/shots/new-releases.jpg" alt="Rilisan terbaru" width="432" height="960" loading="lazy"><figcaption>Rilisan baru</figcaption></figure></li>
+    <li><figure><img src="assets/shots/replay-story.jpg" alt="Ringkasan dengar ala story" width="432" height="960" loading="lazy"><figcaption>Replay story</figcaption></figure></li>
+    <li><figure><img src="assets/shots/screensaver.jpg" alt="Mode ambient screensaver" width="432" height="960" loading="lazy"><figcaption>Ambient</figcaption></figure></li>
+  </ul>
+</section>
 
-  <!-- OFFLINE -->
-  <section>
-    <div class="wrap split rev">
-      <div>
-        <div class="kicker rv">Offline</div>
-        <h2 class="rv d1">Offline, tanpa<br>repot mikir.</h2>
-        <p class="lead rv d2">Offline Mix menyimpan lagu favorit dan yang paling sering kamu putar saat ada Wi-Fi. Putus sinyal? Lagu tetap jalan dan antrean pindah ke musik yang sudah ada di HP.</p>
-        <div class="stats rv d3">
-          <div class="stat glass"><b>Otomatis</b><span>Offline Mix</span></div>
-          <div class="stat glass"><b>Cache</b><span>Semua yang diputar tersimpan</span></div>
-          <div class="stat glass"><b>Harian</b><span>Backup ke Google Drive</span></div>
-        </div>
-      </div>
-      <div class="shot rv d1"><div class="phone float"><img src="assets/shots/library.jpg" alt="Pustaka dengan Offline Mix dan Downloaded" loading="lazy"></div></div>
-    </div>
-  </section>
+<section id="fitur" class="feat" aria-labelledby="fH">
+  <div class="sec-head">
+    <p class="num">02</p>
+    <h2 id="fH">Isinya <em>lengkap</em>, bukan cuma cantik</h2>
+  </div>
+  <div class="bento">
+    <article class="card c-lg">
+      <h3>Liquid Glass dari ujung ke ujung</h3>
+      <p>Panel bening, blur halus, dan pantulan cahaya. Bilah bawah berisi Beranda, Koleksi, dan Kamu, plus tombol cari bulat yang berdiri sendiri.</p>
+      <div class="tabbar" aria-hidden="true"><span class="pill"><i class="on">Beranda</i><i>Koleksi</i><i>Kamu</i></span><span class="round">⌕</span></div>
+    </article>
+    <article class="card c-tall accent">
+      <h3>Dynamic Island di atas app lain</h3>
+      <p>Lagu tetap kelihatan waktu kamu buka aplikasi lain. Ketuk buat melebar jadi kartu kontrol, lengkap dengan satu baris lirik.</p>
+    </article>
+    <article class="card">
+      <h3>Lirik sinkron</h3>
+      <p>Jalan mengikuti lagu, dan muncul juga di layar kunci.</p>
+    </article>
+    <article class="card">
+      <h3>Dengar Bersama</h3>
+      <p>Chat publik dan room lewat kode, link, atau QR.</p>
+    </article>
+    <article class="card">
+      <h3>Profil &amp; streak</h3>
+      <p>Hari berturut-turut dengerin, plus statistik kebiasaanmu.</p>
+    </article>
+    <article class="card c-wide">
+      <h3>Bawa playlist lamamu</h3>
+      <p>Impor dari YouTube dan Spotify, nggak perlu nyusun ulang dari nol.</p>
+    </article>
+    <article class="card">
+      <h3>Mode ambient</h3>
+      <p>Layar jadi lukisan warna dari sampul lagu.</p>
+    </article>
+    <article class="card">
+      <h3>Unduh offline</h3>
+      <p>Simpan lagu favorit, putar tanpa kuota.</p>
+    </article>
+    <article class="card">
+      <h3>Update otomatis</h3>
+      <p>Ambil rilis dari GitHub, lengkap dengan ukuran dan catatan perubahan.</p>
+    </article>
+    <article class="card">
+      <h3>Bahasa Indonesia</h3>
+      <p>Antarmuka berbahasa kita. Gratis dan open source.</p>
+    </article>
+  </div>
+</section>
 
-  <!-- PUSTAKA / PERSONAL -->
-  <section>
-    <div class="wrap split">
-      <div>
-        <div class="kicker rv">Pustaka</div>
-        <h2 class="rv d1">Playlist yang<br>mengisi dirinya sendiri.</h2>
-        <p class="lead rv d2">Dari On Repeat sampai Forgotten Favorites, pustakamu terus menyusun musik sesuai kebiasaanmu. Cari lagumu lewat judul, atau lewat sepotong liriknya.</p>
-        <ul class="ticks rv d2">
-          <li>Playlist pintar: On Repeat, Paling Sering, Favorit yang Terlupa</li>
-          <li>Mix sesuai waktu: pagi, siang, sore, dan larut malam</li>
-          <li>Pencarian dengan filter yang memaafkan salah ketik</li>
-          <li>Rilis baru dari artis yang kamu ikuti, lengkap dengan notifikasi</li>
-          <li>Putaran tersinkron ke riwayat YouTube Music</li>
-        </ul>
-      </div>
-      <div class="shot rv d1"><div class="phone float"><img src="assets/shots/playlist-suggestions.jpg" alt="Saran lagu untuk playlist" loading="lazy"></div></div>
+<section id="bareng" class="bareng" aria-labelledby="bH">
+  <div class="sec-head">
+    <p class="num">03</p>
+    <h2 id="bH">Dengar <em>Bersama</em></h2>
+  </div>
+  <div class="bareng-grid">
+    <div class="b-text">
+      <p class="lead">Satu lagu, banyak telinga. Masuk ke chat publik buat ketemu orang baru, atau bikin room privat cuma buat gengmu.</p>
+      <ol class="b-list">
+        <li><b>Pakai kode.</b> Bikin room, kasih kode pendeknya ke temen.</li>
+        <li><b>Pakai link.</b> Tempel di grup chat, sekali ketuk langsung masuk.</li>
+        <li><b>Pakai QR.</b> Temen yang ada di sebelahmu tinggal scan.</li>
+      </ol>
     </div>
-  </section>
+    <div class="room glass" aria-hidden="true">
+      <div class="room-top"><span class="live">LIVE</span><span>Room · 4 orang</span></div>
+      <div class="qr"><svg viewBox="0 0 21 21" shape-rendering="crispEdges"><use href="#qrp"/></svg></div>
+      <div class="code">KODE <b>AU-7K2Q</b></div>
+      <div class="avs"><i style="--h:35"></i><i style="--h:200"></i><i style="--h:300"></i><i style="--h:140"></i></div>
+    </div>
+  </div>
+</section>
 
-  <!-- LEBIH BANYAK -->
-  <section>
-    <div class="wrap center">
-      <div class="kicker rv">Dan masih banyak lagi</div>
-      <h2 class="rv d1">Semua yang kamu<br>butuhkan, dan sedikit lebih.</h2>
-      <div class="grid">
-        <div class="card glass rv"><div class="ic">◔</div><h3>Replay</h3><p>Bulanmu dalam menit, lagu dan artis teratas, diputar seperti story dan bisa dibagikan sebagai gambar.</p></div>
-        <div class="card glass rv d1"><div class="ic">▤</div><h3>Widget &amp; layar kunci</h3><p>Widget Now Playing dan lirik langsung yang bergeser baris demi baris, juga lirik di layar kunci.</p></div>
-        <div class="card glass rv d2"><div class="ic">◉</div><h3>Android Auto</h3><p>Putar lewat mobil atau perintah suara Google Assistant, dan lanjut otomatis saat headphone tersambung.</p></div>
-        <div class="card glass rv"><div class="ic">✦</div><h3>Shuffle pintar</h3><p>Tidak pernah artis yang sama dua kali berturut-turut, dan condong ke yang kamu suka.</p></div>
-        <div class="card glass rv d1"><div class="ic">▭</div><h3>Mode landscape</h3><p>Tab di sisi dan pemutar dua kolom: sampul di satu sisi, kontrol di sisi lain.</p></div>
-        <div class="card glass rv d2"><div class="ic">☾</div><h3>Screen saver</h3><p>Saat mengisi daya, layar menampilkan sampul, lirik, dan jam.</p></div>
-      </div>
-    </div>
-  </section>
+<section id="pasang" class="steps" aria-labelledby="pH">
+  <div class="sec-head">
+    <p class="num">04</p>
+    <h2 id="pH">Cara <em>pasang</em></h2>
+  </div>
+  <ol class="step-list">
+    <li><span class="big">1</span><div><h3>Unduh APK</h3><p>Tekan tombol unduh di bawah ini, file-nya akan masuk ke folder Unduhan.</p></div></li>
+    <li><span class="big">2</span><div><h3>Izinkan sumber lain</h3><p>Kalau Android nanya, izinkan pasang dari browser atau pengelola file yang kamu pakai.</p></div></li>
+    <li><span class="big">3</span><div><h3>Buka &amp; pasang</h3><p>Ketuk file APK, pilih Pasang, tunggu beberapa detik.</p></div></li>
+    <li><span class="big">4</span><div><h3>Izinkan overlay</h3><p>Biar Dynamic Island bisa tampil di atas aplikasi lain, nyalakan izin tampil di atas aplikasi.</p></div></li>
+  </ol>
+  <div class="dl glass">
+    <div><b data-text="version">Versi 0.3.5</b><span>Android · gratis</span></div>
+    <a class="btn" data-link="download" href="https://github.com/vinxzoffcc/Aurova-Music/releases/latest">Unduh APK</a>
+  </div>
+</section>
 
-  <!-- LAYAR -->
-  <section id="layar" style="padding-bottom:40px">
-    <div class="wrap car-head">
-      <div>
-        <div class="kicker rv">Layar</div>
-        <h2 class="rv d1">Lihat-lihat dulu.</h2>
-      </div>
-      <div class="car-btns rv d1">
-        <button class="circ glass" id="prev" aria-label="Sebelumnya">‹</button>
-        <button class="circ glass" id="next" aria-label="Berikutnya">›</button>
-      </div>
-    </div>
-    <div class="track" id="track">
-      <figure class="phone"><img src="assets/shots/home.jpg" alt="Beranda"></figure>
-      <figure class="phone"><img src="assets/shots/now-playing.jpg" alt="Sedang diputar"></figure>
-      <figure class="phone"><img src="assets/shots/lyrics.jpg" alt="Lirik"></figure>
-      <figure class="phone"><img src="assets/shots/queue.jpg" alt="Antrean"></figure>
-      <figure class="phone"><img src="assets/shots/album.jpg" alt="Halaman album"></figure>
-      <figure class="phone"><img src="assets/shots/artist.jpg" alt="Halaman artis"></figure>
-      <figure class="phone"><img src="assets/shots/search-lyrics.jpg" alt="Cari lewat lirik"></figure>
-      <figure class="phone"><img src="assets/shots/new-releases.jpg" alt="Rilis baru"></figure>
-      <figure class="phone"><img src="assets/shots/replay-story.jpg" alt="Replay"></figure>
-      <figure class="phone"><img src="assets/shots/lyrics-widget.jpg" alt="Widget lirik"></figure>
-      <figure class="phone land"><img src="assets/shots/landscape-player.jpg" alt="Pemutar landscape"></figure>
-    </div>
-  </section>
-
-  <!-- UNDUH -->
-  <section id="unduh" style="padding-top:60px">
-    <div class="wrap">
-      <div class="dl glass rv">
-        <img class="appicon" src="assets/icon.png" alt="Ikon Aurova">
-        <h2>Dapatkan Aurova.</h2>
-        <p><span data-text="version">Versi 0.3.5</span> · Android 12 atau lebih baru · Gratis</p>
-        <div class="cta">
-          <a class="btn" data-link="download" href="https://github.com/vinxzoffcc/Aurova-Music/releases/latest">Unduh APK</a>
-        </div>
-        <a class="more" data-link="releases" href="https://github.com/vinxzoffcc/Aurova-Music/releases">Semua rilis di GitHub ›</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section id="faq">
-    <div class="wrap center">
-      <div class="kicker rv">FAQ</div>
-      <h2 class="rv d1">Pertanyaan? Ini jawabannya.</h2>
-      <div class="faq" style="text-align:left">
-        <details class="glass rv"><summary>Bagaimana cara memasangnya?</summary><div class="ans">Unduh APK dari halaman rilis, buka filenya di HP, lalu izinkan pemasangan dari browser atau pengelola file kalau diminta. Aurova butuh Android 12 atau lebih baru.</div></details>
-        <details class="glass rv"><summary>Apakah perlu masuk akun?</summary><div class="ans">Kamu masuk dengan akun YouTube Music milikmu sendiri. Beranda, pustaka, dan sinkron riwayat bergantung pada akun itu.</div></details>
-        <details class="glass rv"><summary>Apa itu audio 256 kbps?</summary><div class="ans">Kualitas audio Premium. Fitur ini memakai langganan YouTube Music Premium milikmu sendiri.</div></details>
-        <details class="glass rv"><summary>Bagaimana cara memperbaruinya?</summary><div class="ans">Aurova mengecek rilis baru di GitHub. Kamu juga bisa mengunduh APK terbaru dari halaman rilis kapan saja.</div></details>
-        <details class="glass rv"><summary>Apakah gratis?</summary><div class="ans">Ya. Aurova gratis dan open source di bawah lisensi GPL-3.0.</div></details>
-        <details class="glass rv"><summary>Apakah berafiliasi dengan Apple, Google, atau YouTube?</summary><div class="ans">Tidak. Aurova proyek independen dan tidak berafiliasi dengan Apple, Google, atau YouTube.</div></details>
-      </div>
-    </div>
-  </section>
+<section id="faq" class="faq" aria-labelledby="qH">
+  <div class="sec-head">
+    <p class="num">05</p>
+    <h2 id="qH">Sering <em>ditanya</em></h2>
+  </div>
+  <div class="qs">
+    <details><summary>Aurova beneran gratis?</summary><p>Iya, gratis dan open source dengan lisensi GPL-3.0. Nggak ada langganan.</p></details>
+    <details><summary>Bisa buat iPhone?</summary><p>Belum. Aurova dibuat khusus untuk Android, cuma tampilannya yang terinspirasi iOS 26.</p></details>
+    <details><summary>Dynamic Island-nya nggak muncul?</summary><p>Cek izin tampil di atas aplikasi lain di pengaturan Android, lalu nyalakan untuk Aurova.</p></details>
+    <details><summary>Bisa dengerin tanpa internet?</summary><p>Bisa, asal lagunya sudah kamu unduh dulu lewat fitur unduh offline.</p></details>
+    <details><summary>Gimana cara update?</summary><p>Aurova cek rilis di GitHub sendiri dan nunjukin ukuran serta catatan perubahannya sebelum kamu pasang.</p></details>
+    <details><summary>Bisa pindahin playlist dari Spotify?</summary><p>Bisa. Kamu bisa impor playlist dari YouTube maupun Spotify.</p></details>
+  </div>
+</section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <div class="fl">
-      <a href="https://github.com/vinxzoffcc/Aurova-Music">GitHub</a>
-      <a href="https://github.com/vinxzoffcc/Aurova-Music/releases">Rilis</a>
-      <a href="https://github.com/vinxzoffcc/Aurova-Music/issues">Laporkan masalah</a>
-      <a href="https://github.com/vinxzoffcc/Aurova-Music/blob/main/LICENSE">Lisensi GPL-3.0</a>
-    </div>
-    <p>Audio 256 kbps memerlukan langganan YouTube Music Premium. Aurova adalah proyek independen dan tidak berafiliasi dengan Apple, Google, atau YouTube.</p>
-    <p style="margin-top:10px">Aurova adalah modifikasi dari <a style="border-bottom:1px solid var(--line)" href="https://github.com/dragonzords/Pear-Music">Pear Music</a> (dragonzords) dan LiquidTube (enes-github), dirilis di bawah GPL-3.0.</p>
-    <p style="margin-top:14px">© 2026 Aurova</p>
+<footer class="foot">
+  <div class="foot-big">Aurova<span>.</span></div>
+  <div class="foot-cols">
+    <p>Berbasis <b>Pear Music</b> oleh dragonzords, berbasis <b>LiquidTube</b> oleh enes-github, lisensi <b>GPL-3.0</b>.</p>
+    <p class="fl"><a data-link="download" href="https://github.com/vinxzoffcc/Aurova-Music/releases/latest">Unduh</a><a data-link="releases" href="https://github.com/vinxzoffcc/Aurova-Music/releases">Semua rilis</a><a href="#faq">FAQ</a></p>
   </div>
+  <p class="fine">Aurova tidak berafiliasi dengan Apple, YouTube, atau Spotify.</p>
 </footer>
 
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="qrp" fill="#fff">
+<path d="M0 0h7v7H0z M1 1v5h5V1z M2 2h3v3H2z M14 0h7v7h-7z M15 1v5h5V1z M16 2h3v3h-3z M0 14h7v7H0z M1 15v5h5v-5z M2 16h3v3H2z" fill-rule="evenodd"/>
+<path d="M8 0h2v2H8z M11 1h2v2h-2z M8 4h1v3H8z M10 5h3v1h-3z M0 8h2v1H0z M3 8h3v2H3z M7 9h2v2H7z M10 8h2v2h-2z M13 9h3v1h-3z M17 8h4v2h-4z M0 11h1v2H0z M2 11h3v1H2z M6 12h2v2H6z M9 11h3v1H9z M13 12h2v2h-2z M16 11h2v3h-2z M19 12h2v1h-2z M8 15h2v2H8z M11 14h2v2h-2z M14 15h3v1h-3z M18 15h1v3h-1z M20 14h1v2h-1z M8 18h1v3H8z M10 18h3v1h-3z M12 20h3v1h-3z M15 18h2v2h-2z M18 19h3v2h-3z"/></g></defs></svg>
 <script src="js/config.js"></script>
-<script src="js/main.js" defer></script>
+<script src="js/main.js"></script>
 </body>
 </html>
