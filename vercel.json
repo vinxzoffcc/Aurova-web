@@ -19,11 +19,5 @@
         }
       ]
     }
-  ],
-  "rewrites": [
-    {
-      "source": "/t/:code",
-      "destination": "/t/index.html"
-    }
   ]
 }

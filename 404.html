@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aurova</title>
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b0b0f;color:#fff;font-family:system-ui,sans-serif;text-align:center}
+.card{max-width:340px;padding:32px 24px;border-radius:28px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12)}
+h1{font-size:22px;margin:0 0 6px}p{color:#aaa;margin:6px 0 20px}
+.code{font-size:30px;letter-spacing:6px;font-weight:700;margin:12px 0 22px}
+a{display:block;padding:15px;border-radius:999px;text-decoration:none;font-weight:600;margin-top:10px}
+.p{background:#fff;color:#000}.s{background:rgba(255,255,255,.12);color:#fff}
+</style></head><body><div class="card">
+<h1>Gabung ruang Aurova</h1><p>Kamu diundang dengerin musik bareng.</p>
+<div class="code" id="code">-----</div>
+<a class="p" id="open" href="#">Buka di Aurova</a>
+<a class="s" href="https://github.com/vinxzoffcc/Aurova-Music/releases/latest">Belum punya? Unduh Aurova</a>
+</div>
+<script>
+var m=location.pathname.match(/\/t\/([A-Za-z0-9]+)/);var c=m?m[1].toUpperCase():"";
+if(!c){document.querySelector("h1").textContent="Halaman tidak ditemukan";document.querySelector("p").textContent="Link yang kamu buka nggak ada.";document.getElementById("open").href="/";document.getElementById("open").textContent="Ke beranda";}
+document.getElementById("code").textContent=c||"-----";
+var u="aurova://room/"+c;document.getElementById("open").href=u;
+if(c)setTimeout(function(){location.href=u},400);
+</script></body></html>
