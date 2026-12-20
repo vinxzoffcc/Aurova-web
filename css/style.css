@@ -1,10 +1,10 @@
-:root{--bg:#07070a;--ink:#f4f1ea;--mut:#a7a39a;--amb:#FFB020;--gl:rgba(255,255,255,.07);--gl2:rgba(255,255,255,.14);--ln:rgba(255,255,255,.16);--g:16px;--f:"Bricolage Grotesque",system-ui,sans-serif;--s:"Instrument Serif",Georgia,serif}
+:root{--bg:#07070a;--ink:#f4f1ea;--mut:#a7a39a;--amb:#FFB020;--gl:rgba(255,255,255,.07);--gl2:rgba(255,255,255,.14);--ln:rgba(255,255,255,.16);--g:16px;--f:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--s:"Plus Jakarta Sans",system-ui,sans-serif}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
-body{background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--f);overflow-x:hidden;position:relative}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--f);-webkit-font-smoothing:antialiased;overflow-x:hidden;position:relative}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
-em{font-family:var(--s);font-style:italic;font-weight:400}
+em{font-family:var(--f);font-style:normal;font-weight:800;color:var(--amb)}
 :focus-visible{outline:2px solid var(--amb);outline-offset:3px;border-radius:6px}
 .skip{position:absolute;left:-999px;top:8px;background:var(--amb);color:#000;padding:8px 12px;border-radius:8px;z-index:100}
 .skip:focus{left:8px}
@@ -44,8 +44,8 @@ section{padding:56px var(--g)}
 .hero{padding-top:56px;max-width:1240px;margin:0 auto}
 .kicker{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin-bottom:16px}
 .kicker em{text-transform:none;letter-spacing:0;font-size:1.2em;color:var(--amb)}
-h1{font-size:clamp(3.4rem,17vw,10.5rem);line-height:.88;letter-spacing:-.045em;font-weight:800}
-h1 em{font-weight:400;letter-spacing:-.02em;color:var(--amb)}
+h1{font-size:clamp(3rem,12vw,7.5rem);line-height:.95;letter-spacing:-.05em;font-weight:800}
+h1 em{font-weight:800;letter-spacing:-.045em;color:var(--amb)}
 h1 .dot{color:var(--amb)}
 .hero-side{margin-top:32px;max-width:520px}
 .lead{font-size:1.1rem;color:#d6d2c8}
@@ -57,7 +57,7 @@ h1 .dot{color:var(--amb)}
 
 .sec-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;max-width:1240px;margin:0 auto 28px}
 .num{font:600 13px var(--f);color:var(--amb);border:1px solid var(--amb);border-radius:99px;padding:2px 10px}
-h2{font-size:clamp(2rem,7vw,3.8rem);line-height:1;letter-spacing:-.035em;font-weight:800;flex:1 1 100%}
+h2{font-size:clamp(2rem,7vw,3.6rem);line-height:1.02;letter-spacing:-.04em;font-weight:800;flex:1 1 100%}
 h2 em{color:var(--amb)}
 .arrows{display:none;gap:8px;margin-left:auto}
 .arrows button{width:48px;height:48px;border-radius:50%;border:1px solid var(--ln);background:var(--gl);color:var(--ink);font-size:20px;cursor:pointer}
@@ -191,3 +191,6 @@ details p{padding:0 0 18px;color:var(--mut)}
 }
 @media(min-width:720px){.hero{padding-top:88px}}
 .hero{overflow-x:clip}
+
+/* font: Plus Jakarta Sans untuk semua, aksen dengan warna */
+.big{font-family:var(--f);font-style:normal;font-weight:800}
