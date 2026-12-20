@@ -9,7 +9,7 @@
     });
   }
   function mb(bytes){
-    return (bytes / 1048576).toFixed(1).replace('.', ',') + ' MB';
+    return (bytes / 1000000).toFixed(1).replace('.', ',') + ' MB';
   }
   function tanggal(iso){
     try {
@@ -25,7 +25,7 @@
       set('downloads', d.downloads.toLocaleString('id-ID'));
       set('sha', d.sha256);
       set('date', tanggal(d.at));
-      set('min', 'Android ' + d.min_android + ' ke atas');
+      set('min', 'Android ' + d.min_android + '.0 ke atas');
     })
     .catch(function(){ /* tetap tampil tanda — kalau server belum siap */ });
 })();
