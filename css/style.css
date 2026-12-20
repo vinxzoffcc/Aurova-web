@@ -168,3 +168,26 @@ details p{padding:0 0 18px;color:var(--mut)}
  *,*::before,*::after{animation:none!important;transition:none!important}
  .rv{opacity:1;transform:none}
 }
+
+/* hero dan header baru */
+.top{position:sticky;top:0;margin-top:0;background:rgba(7,7,10,.55);-webkit-backdrop-filter:blur(22px) saturate(1.3);backdrop-filter:blur(22px) saturate(1.3);border-bottom:1px solid rgba(255,255,255,.06);z-index:20;padding-top:calc(12px + env(safe-area-inset-top))}
+.hero{display:flex;flex-direction:column;align-items:center;text-align:center;max-width:none;padding-top:64px;padding-bottom:0}
+.hero h1{font-size:clamp(3.2rem,13vw,8rem)}
+.hero .kicker{margin-bottom:14px}
+.hero .lead{max-width:540px;margin:22px auto 0;font-size:1.05rem}
+.hero .cta{justify-content:center;margin:26px 0 14px}
+.hero .meta{margin-top:4px}
+.fan{position:relative;width:100%;max-width:520px;height:460px;margin:56px auto 0}
+.fan img{position:absolute;left:50%;top:0;border-radius:40px;border:9px solid #141418;box-shadow:0 50px 90px -30px #000,inset 0 0 0 1px rgba(255,255,255,.08)}
+.fan .f-main{width:250px;transform:translateX(-50%);z-index:3}
+.fan .f-back{width:215px;top:70px;transform:translateX(-118%) rotate(-7deg);z-index:2;opacity:.92}
+.fan .f-back2{width:215px;top:70px;transform:translateX(18%) rotate(7deg);z-index:1;opacity:.92}
+@media(max-width:600px){
+ .fan{height:400px;max-width:100%}
+ .fan .f-main{width:210px}
+ .fan .f-back,.fan .f-back2{width:170px;top:80px}
+ .fan .f-back{transform:translateX(-132%) rotate(-6deg)}
+ .fan .f-back2{transform:translateX(32%) rotate(6deg)}
+}
+@media(min-width:720px){.hero{padding-top:88px}}
+.hero{overflow-x:clip}
