@@ -2,15 +2,14 @@
 //  PENGATURAN WEBSITE AUROVA — edit di sini, tidak perlu buka index.html
 // ============================================================
 window.AUROVA_CONFIG = {
-  // Teks versi yang tampil di kartu unduh
-  version: "Versi 0.3.5",
+  // Server Aurova. Versi, ukuran, dan jumlah unduhan diambil dari sini.
+  apiBase: "https://api.aurova.web.id",
+
+  // Versi cadangan kalau server tidak bisa dihubungi
+  version: "0.4.196",
 
   links: {
-    // Tombol "Unduh APK". Ganti dengan link MediaFire kamu, contoh:
-    // download: "https://www.mediafire.com/file/xxxxxxxx/Aurova.apk/file",
-    download: "https://github.com/vinxzoffcc/Aurova-Music/releases/latest",
-
-    // Link kecil "Semua rilis di ..." di bawah tombol
-    releases: "https://github.com/vinxzoffcc/Aurova-Music/releases"
+    // Tombol "Unduh APK": langsung mengunduh aurova.apk dari server sendiri
+    download: "https://api.aurova.web.id/v1/apk/aurova.apk"
   }
 };

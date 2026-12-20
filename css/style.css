@@ -145,6 +145,23 @@ details p{padding:0 0 18px;color:var(--mut)}
  .fl{justify-content:flex-end}
 }
 @media(min-width:1100px){:root{--g:48px}.track li{width:290px}.hero{padding-top:24px}}
+/* unduh */
+.unduh{max-width:1240px;margin:0 auto}
+.dl-grid{display:grid;gap:14px}
+.dl-card{padding:28px 24px;display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.dl-name{font-size:1.6rem;font-weight:800;letter-spacing:-.03em}
+.dl-sub{color:var(--mut);font-size:.95rem;margin-bottom:14px}
+.dl-card .btn{margin-top:4px}
+.dl-note{font-size:13px;color:var(--mut);margin-top:12px}
+.spec{margin:0;padding:8px 24px;display:grid;gap:0}
+.spec>div{display:grid;grid-template-columns:110px 1fr;gap:12px;padding:14px 0;border-top:1px solid var(--ln);align-items:baseline}
+.spec>div:first-child{border-top:0}
+.spec dt{color:var(--mut);font-size:14px}
+.spec dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums;min-width:0}
+.spec .wide{grid-template-columns:110px 1fr}
+.spec .sha{font:500 12px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;word-break:break-all;color:#d6d2c8;font-weight:400}
+@media(min-width:720px){.dl-grid{grid-template-columns:1fr 1.1fr;align-items:stretch}}
+
 @media(prefers-reduced-motion:reduce){
  html{scroll-behavior:auto}
  *,*::before,*::after{animation:none!important;transition:none!important}
