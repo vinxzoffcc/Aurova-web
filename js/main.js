@@ -54,3 +54,29 @@
   if(reduce){ show(2); }
   else { show(0); setInterval(function(){ i=(i+1)%seq.length; show(i); }, 2800); }
 })();
+
+// Tumpukan tiga layar di hero: bisa digeser kiri/kanan (sentuh atau mouse)
+(function(){
+  var fan = document.querySelector('.fan');
+  if(!fan) return;
+  var imgs = [].slice.call(fan.querySelectorAll('img'));
+  if(imgs.length < 3) return;
+  var cls = ['f-main','f-back','f-back2']; // depan, kiri, kanan
+  var stack = [imgs[2], imgs[0], imgs[1]]; // depan: layar sedang diputar
+  function paint(){
+    stack.forEach(function(el, i){ el.className = cls[i]; });
+  }
+  function next(){ stack = [stack[2], stack[0], stack[1]]; paint(); }
+  function prev(){ stack = [stack[1], stack[2], stack[0]]; paint(); }
+  paint();
+  var sx = null, sy = null;
+  fan.addEventListener('pointerdown', function(e){ sx = e.clientX; sy = e.clientY; });
+  fan.addEventListener('pointerup', function(e){
+    if(sx === null) return;
+    var dx = e.clientX - sx, dy = e.clientY - sy;
+    sx = null;
+    if(Math.abs(dx) < 40 || Math.abs(dx) < Math.abs(dy)) return;
+    if(dx < 0) next(); else prev();
+  });
+  fan.addEventListener('pointercancel', function(){ sx = null; });
+})();

@@ -194,3 +194,5 @@ details p{padding:0 0 18px;color:var(--mut)}
 
 /* font: Plus Jakarta Sans untuk semua, aksen dengan warna */
 .big{font-family:var(--f);font-style:normal;font-weight:800}
+.fan img{transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .5s,width .5s;touch-action:pan-y;cursor:grab;-webkit-user-drag:none;user-select:none}
+.fan img:active{cursor:grabbing}
